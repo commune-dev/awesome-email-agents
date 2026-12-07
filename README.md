@@ -90,6 +90,8 @@ Model Context Protocol servers that give AI assistants (Claude Desktop, Cursor, 
 
 **[mcp-server-sendgrid](https://github.com/modelcontextprotocol/servers)** — Official MCP server for SendGrid email sending.
 
+**[MCPEmails](https://mcpemails.com)** — Hosted MCP server that gives Claude, ChatGPT, Cursor and other MCP clients your own Gmail, Outlook / Microsoft 365 or any IMAP/SMTP mailbox: read, search, send, draft, organize and schedule. Remote at `https://mcpemails.com/api/mcp` with OAuth, or self-host with Docker. [Albretsen/MCPEmails](https://github.com/Albretsen/MCPEmails).
+
 ---
 
 ## Framework Integrations
