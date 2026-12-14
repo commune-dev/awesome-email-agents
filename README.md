@@ -90,6 +90,10 @@ Model Context Protocol servers that give AI assistants (Claude Desktop, Cursor, 
 
 **[mcp-server-sendgrid](https://github.com/modelcontextprotocol/servers)** — Official MCP server for SendGrid email sending.
 
+**[Email Validation LLC](https://email-validation.org/docs/mcp/)** — Remote MCP server that lets an agent check whether an address is valid before sending; it verifies addresses and does not provision inboxes or send mail.
+- Setup: Streamable HTTP endpoint with a scoped API key or OAuth ([docs](https://email-validation.org/docs/mcp/))
+- Purpose-built
+
 ---
 
 ## Framework Integrations
