@@ -90,6 +90,13 @@ Model Context Protocol servers that give AI assistants (Claude Desktop, Cursor, 
 
 **[mcp-server-sendgrid](https://github.com/modelcontextprotocol/servers)** — Official MCP server for SendGrid email sending.
 
+
+
+**[OutboundArmor](https://github.com/Maffiay/outbound-armor-b2b-domain-kyb-mcp)** — B2B email security gateway (Mimecast/Proofpoint/Barracuda) & domain hygiene MCP server + free browser-side DoH checker.
+- Live Checker: [Browser DoH Tool](https://maffiay.github.io/outbound-armor-b2b-domain-kyb-mcp/)
+- GitHub: [Maffiay/outbound-armor-b2b-domain-kyb-mcp](https://github.com/Maffiay/outbound-armor-b2b-domain-kyb-mcp)
+- Purpose-built
+
 ---
 
 ## Framework Integrations
